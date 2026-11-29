@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-10-02T10:19:23Z",
+  "updatedAt": "2026-11-29T10:59:10Z",
   "filters": {
     "heroines": [
       "Alisa",
@@ -8935,7 +8935,8 @@
         "Comedy",
         "Drama",
         "Trash"
-      ]
+      ],
+      "steamWorkshopId": "3125102621"
     },
     {
       "id": "underwater",
@@ -9129,7 +9130,8 @@
       ],
       "tags": [
         "In development"
-      ]
+      ],
+      "steamWorkshopId": "2985860435"
     },
     {
       "id": "Everlasting_race_2",
@@ -9345,7 +9347,8 @@
       ],
       "tags": [
         "Completed"
-      ]
+      ],
+      "steamWorkshopId": "2637613102"
     },
     {
       "id": "infpmods",
@@ -9784,7 +9787,8 @@
       "heroines": [],
       "genres": [
         "Slice of life"
-      ]
+      ],
+      "steamWorkshopId": "2996659284"
     },
     {
       "id": "elm",
@@ -10027,7 +10031,8 @@
       "heroines": [],
       "genres": [
         "Slice of life"
-      ]
+      ],
+      "steamWorkshopId": "3029088946"
     },
     {
       "id": "mod_ole_ole",
@@ -10105,7 +10110,8 @@
       ],
       "tags": [
         "Completed"
-      ]
+      ],
+      "steamWorkshopId": "2281609909"
     },
     {
       "id": "Dva",
@@ -10320,7 +10326,8 @@
       ],
       "tags": [
         "Completed"
-      ]
+      ],
+      "steamWorkshopId": "842870306"
     },
     {
       "id": "drive_mod",
@@ -10416,7 +10423,8 @@
       ],
       "tags": [
         "In development"
-      ]
+      ],
+      "steamWorkshopId": "3243069528"
     },
     {
       "id": "Zhenya_story_of_love",
@@ -10511,7 +10519,8 @@
         "Romance",
         "Mystery",
         "Drama"
-      ]
+      ],
+      "steamWorkshopId": "2908303508"
     },
     {
       "id": "Zakat",
@@ -10718,7 +10727,8 @@
       "heroines": [],
       "genres": [
         "Horror"
-      ]
+      ],
+      "steamWorkshopId": "2965123547"
     },
     {
       "id": "astral",
@@ -10801,7 +10811,8 @@
       "heroines": [],
       "genres": [
         "Slice of life"
-      ]
+      ],
+      "steamWorkshopId": "3314351492"
     },
     {
       "id": "Chaser_Kettle",
@@ -10815,7 +10826,8 @@
       ],
       "tags": [
         "Completed"
-      ]
+      ],
+      "steamWorkshopId": "2644614359"
     },
     {
       "id": "chaser2",
@@ -10826,7 +10838,8 @@
       "heroines": [],
       "genres": [
         "Slice of life"
-      ]
+      ],
+      "steamWorkshopId": "2716638719"
     },
     {
       "id": "chaser3",
@@ -10837,7 +10850,8 @@
       "heroines": [],
       "genres": [
         "Slice of life"
-      ]
+      ],
+      "steamWorkshopId": "2741068499"
     },
     {
       "id": "performer_of_desires",
@@ -10969,7 +10983,8 @@
       "heroines": [],
       "genres": [
         "Slice of life"
-      ]
+      ],
+      "steamWorkshopId": "2964943810"
     },
     {
       "id": "sofp",
@@ -11231,7 +11246,8 @@
         "Comedy",
         "Drama",
         "Action"
-      ]
+      ],
+      "steamWorkshopId": "3307804703"
     },
     {
       "id": "scenario_neverforgottencamp",
@@ -11248,7 +11264,8 @@
       ],
       "tags": [
         "Completed"
-      ]
+      ],
+      "steamWorkshopId": "489961238"
     },
     {
       "id": "LampSummer",
@@ -11301,7 +11318,8 @@
       "heroines": [],
       "genres": [
         "Trash"
-      ]
+      ],
+      "steamWorkshopId": "3309201347"
     },
     {
       "id": "ttw",
@@ -11370,7 +11388,8 @@
       ],
       "tags": [
         "In development"
-      ]
+      ],
+      "steamWorkshopId": "2271912366"
     },
     {
       "id": "sunlight",
@@ -11404,7 +11423,8 @@
       ],
       "genres": [
         "Sci-fi"
-      ]
+      ],
+      "steamWorkshopId": "2846061768"
     },
     {
       "id": "bcpb",
@@ -11530,7 +11550,8 @@
       ],
       "tags": [
         "Completed"
-      ]
+      ],
+      "steamWorkshopId": "1966547156"
     },
     {
       "id": "TWITT",
@@ -11758,7 +11779,8 @@
       ],
       "tags": [
         "In development"
-      ]
+      ],
+      "steamWorkshopId": "2525834549"
     },
     {
       "id": "nasoyanod",
@@ -11808,7 +11830,8 @@
       "heroines": [],
       "genres": [
         "Slice of life"
-      ]
+      ],
+      "steamWorkshopId": "2979011719"
     },
     {
       "id": "Niebyvaloie_Prikliuchieniie",
@@ -11943,7 +11966,8 @@
       "heroines": [],
       "genres": [
         "Slice of life"
-      ]
+      ],
+      "steamWorkshopId": "3168222365"
     },
     {
       "id": "oneday",
@@ -12149,7 +12173,8 @@
       "genres": [],
       "tags": [
         "Completed"
-      ]
+      ],
+      "steamWorkshopId": "1103462443"
     },
     {
       "id": "pizdecinsovenok",
@@ -12320,7 +12345,8 @@
       "heroines": [],
       "genres": [
         "Slice of life"
-      ]
+      ],
+      "steamWorkshopId": "1343061052"
     },
     {
       "id": "ModOne",
@@ -12486,7 +12512,8 @@
         "Drama",
         "Horror",
         "Thriller"
-      ]
+      ],
+      "steamWorkshopId": "2894809094"
     },
     {
       "id": "ld",
@@ -12681,7 +12708,8 @@
       ],
       "genres": [
         "Slice of life"
-      ]
+      ],
+      "steamWorkshopId": "3460034581"
     },
     {
       "id": "ytopia",
@@ -12798,7 +12826,8 @@
       "heroines": [],
       "genres": [
         "Adventure"
-      ]
+      ],
+      "steamWorkshopId": "3260161178"
     },
     {
       "id": "RoadToGlory",
@@ -13080,7 +13109,8 @@
       ],
       "tags": [
         "In development"
-      ]
+      ],
+      "steamWorkshopId": "1611083396"
     },
     {
       "id": "7-8_Gofman",
@@ -13555,7 +13585,8 @@
         "Drama",
         "Trash",
         "Adventure"
-      ]
+      ],
+      "steamWorkshopId": "2880195044"
     },
     {
       "id": "snitch",
@@ -13609,7 +13640,8 @@
       ],
       "tags": [
         "In development"
-      ]
+      ],
+      "steamWorkshopId": "2779104299"
     },
     {
       "id": "we_call_it_paradise",
@@ -13620,7 +13652,8 @@
       "heroines": [],
       "genres": [
         "Slice of life"
-      ]
+      ],
+      "steamWorkshopId": "3360195305"
     },
     {
       "id": "yourlastshot",
@@ -13746,7 +13779,8 @@
       "heroines": [],
       "genres": [
         "Slice of life"
-      ]
+      ],
+      "steamWorkshopId": "3003574084"
     },
     {
       "id": "horroussummer",
@@ -13801,7 +13835,8 @@
       "genres": [],
       "tags": [
         "Completed"
-      ]
+      ],
+      "steamWorkshopId": "3625145469"
     },
     {
       "id": "filters_lb",
@@ -13852,7 +13887,8 @@
       ],
       "genres": [
         "Slice of life"
-      ]
+      ],
+      "steamWorkshopId": "3014244290"
     },
     {
       "id": "asana",
@@ -13966,7 +14002,8 @@
       ],
       "tags": [
         "Completed"
-      ]
+      ],
+      "steamWorkshopId": "503341838"
     },
     {
       "id": "exorcist",
@@ -14566,7 +14603,8 @@
       "heroines": [],
       "genres": [
         "Slice of life"
-      ]
+      ],
+      "steamWorkshopId": "2800337601"
     },
     {
       "id": "skodastreetracing3",
@@ -14577,7 +14615,8 @@
       "heroines": [],
       "genres": [
         "Slice of life"
-      ]
+      ],
+      "steamWorkshopId": "2834984811"
     },
     {
       "id": "alternative_summer",
@@ -14733,7 +14772,8 @@
       "heroines": [
         "Zhenya"
       ],
-      "genres": []
+      "genres": [],
+      "steamWorkshopId": "2679945792"
     },
     {
       "id": "pacanskoe_leto",

@@ -57,6 +57,15 @@
       "downloadUrl": "https://disk.yandex.ru/d/fqL2eHJyOE8oaQ?path=%2Fmods%2Fscenario_alt_1.2.1_android.zip",
       "sizeBytes": 772392010,
       "sha256": "02491cc98e4ec0bc2cabe1eb62a045f514df1feeb4596f08598d25db60384c1e",
+      "legacyInstallations": [
+        {
+          "folderName": "scenario_alt",
+          "file": "Config/res/7dl_vars_init.rpy",
+          "sizeBytes": 48428,
+          "sha256": "1a8bcd46322b9025ca19443af7e93ac83d720fe54675f37fa569d786ba83d2b2",
+          "version": "1.1"
+        }
+      ],
       "steamWorkshopId": "441054187",
       "steamPopularityRank": 2,
       "genres": [
@@ -10282,6 +10291,14 @@
       "downloadUrl": "https://disk.yandex.ru/d/fqL2eHJyOE8oaQ?path=%2Fmods%2Fdearaliceport_Mobile_paths_fixed.zip",
       "sizeBytes": 251439148,
       "sha256": "d690b84d5ec1e972ba5248e64c16e894e4018fc7675b8678d4cf75150b8a6c26",
+      "legacyInstallations": [
+        {
+          "folderName": "dearaliceport",
+          "file": "Dear Alice.rpy",
+          "sizeBytes": 546662,
+          "sha256": "539ac33b827b9eb6b508bf0f8d0efe0c4a5f1d9ac7133d8d3ba0e8af302b64fa"
+        }
+      ],
       "heroines": [
         "Alisa"
       ],
@@ -11991,6 +12008,14 @@
       "downloadUrl": "https://disk.yandex.ru/d/fqL2eHJyOE8oaQ?path=%2Fmods%2FLoner_Mobile_saf_fix.zip",
       "sizeBytes": 439811898,
       "sha256": "d4a17953553f91ad1b1be9c3030afdfdecdf5322ab7253e42c2236555c8e63de",
+      "legacyInstallations": [
+        {
+          "folderName": "Loner",
+          "file": "config/ed_screens.rpy",
+          "sizeBytes": 50422,
+          "sha256": "f369e3aa28f486788fdca2a951e149d566b3d73fb8042fea4559009c10155693"
+        }
+      ],
       "heroines": [],
       "genres": [
         "Slice of life"

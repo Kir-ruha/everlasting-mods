@@ -14785,6 +14785,28 @@
         "Trash"
       ],
       "steamWorkshopId": "545401420"
+    },
+    {
+      "id": "adskiy_ray",
+      "title": "Адский Рай Моей Души",
+      "author": "Stormik",
+      "downloadUrl": "https://disk.yandex.ru/d/fqL2eHJyOE8oaQ?path=%2Fmods%2Fadskiy_ray.zip",
+      "sizeBytes": 131595933,
+      "sha256": "5f92cb002b11cafdbe3aa58641447ad5d7fbdb93c54996ea1594abcf602b1ccc",
+      "steamWorkshopId": "3853804420",
+      "heroines": [
+        "Lena",
+        "Slavya"
+      ],
+      "genres": [
+        "Thriller",
+        "Romance",
+        "Horror",
+        "Drama"
+      ],
+      "tags": [
+        "In development"
+      ]
     }
   ]
 }

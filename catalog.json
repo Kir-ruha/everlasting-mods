@@ -53,8 +53,10 @@
       "id": "scenario_alt_1.1",
       "title": "7 Дней Лета: Lost Alpha",
       "author": "Элдхэнн",
-      "downloadUrl": "https://disk.yandex.ru/d/fqL2eHJyOE8oaQ?path=%2Fmods%2Fscenario_alt_1.1_android.zip",
-      "sizeBytes": 764796963,
+      "version": "1.2.1",
+      "downloadUrl": "https://disk.yandex.ru/d/fqL2eHJyOE8oaQ?path=%2Fmods%2Fscenario_alt_1.2.1_android.zip",
+      "sizeBytes": 772392010,
+      "sha256": "02491cc98e4ec0bc2cabe1eb62a045f514df1feeb4596f08598d25db60384c1e",
       "steamWorkshopId": "441054187",
       "steamPopularityRank": 2,
       "genres": [
@@ -8807,7 +8809,7 @@
     },
     {
       "id": "scenario_alt",
-      "title": "7 Дней Лета",
+      "title": "7 Дней Лета (версия 0.40)",
       "author": "-",
       "downloadUrl": "https://disk.yandex.ru/d/fqL2eHJyOE8oaQ?path=%2Fmods%2Fscenario_alt_Mobile.zip",
       "sizeBytes": 927993471,
@@ -8822,8 +8824,7 @@
       ],
       "tags": [
         "In development"
-      ],
-      "steamWorkshopId": "441054187"
+      ]
     },
     {
       "id": "snam",
@@ -10297,8 +10298,9 @@
       "id": "dearaliceport",
       "title": "Дорогая Алиса",
       "author": "-",
-      "downloadUrl": "https://disk.yandex.ru/d/fqL2eHJyOE8oaQ?path=%2Fmods%2Fdearaliceport_Mobile.zip",
-      "sizeBytes": 251607812,
+      "downloadUrl": "https://disk.yandex.ru/d/fqL2eHJyOE8oaQ?path=%2Fmods%2Fdearaliceport_Mobile_paths_fixed.zip",
+      "sizeBytes": 251439148,
+      "sha256": "d690b84d5ec1e972ba5248e64c16e894e4018fc7675b8678d4cf75150b8a6c26",
       "heroines": [
         "Alisa"
       ],
@@ -12005,8 +12007,9 @@
       "id": "Loner",
       "title": "Одиночка",
       "author": "-",
-      "downloadUrl": "https://disk.yandex.ru/d/fqL2eHJyOE8oaQ?path=%2Fmods%2FLoner_Mobile.zip",
-      "sizeBytes": 439942454,
+      "downloadUrl": "https://disk.yandex.ru/d/fqL2eHJyOE8oaQ?path=%2Fmods%2FLoner_Mobile_saf_fix.zip",
+      "sizeBytes": 439811898,
+      "sha256": "d4a17953553f91ad1b1be9c3030afdfdecdf5322ab7253e42c2236555c8e63de",
       "heroines": [],
       "genres": [
         "Slice of life"

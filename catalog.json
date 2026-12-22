@@ -128,10 +128,10 @@
       "id": "MRS",
       "title": "Моё рыжее счастье",
       "author": "BangkokTaganrog",
-      "version": "1.0.1",
+      "version": "1.0.2",
       "downloadUrl": "https://disk.yandex.ru/d/fqL2eHJyOE8oaQ?path=%2Fmods%2FMRS_Android.zip",
-      "sizeBytes": 57528760,
-      "sha256": "04bc0510dce016ca6835b7aa302fe7fdb3373ee6dc849c9a78b05b644b065b65",
+      "sizeBytes": 57528759,
+      "sha256": "e3adafb050a92fe796a4f785331cd5b6db4bc08c3dd95bf14fc9f675e3e0b44a",
       "legacyInstallations": [
         {
           "folderName": "MRS",

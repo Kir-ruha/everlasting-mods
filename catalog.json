@@ -128,8 +128,18 @@
       "id": "MRS",
       "title": "Моё рыжее счастье",
       "author": "BangkokTaganrog",
+      "version": "1.0.1",
       "downloadUrl": "https://disk.yandex.ru/d/fqL2eHJyOE8oaQ?path=%2Fmods%2FMRS_Android.zip",
-      "sizeBytes": 57458551,
+      "sizeBytes": 57528760,
+      "sha256": "04bc0510dce016ca6835b7aa302fe7fdb3373ee6dc849c9a78b05b644b065b65",
+      "legacyInstallations": [
+        {
+          "folderName": "MRS",
+          "file": "sprites_lol.rpy",
+          "sizeBytes": 855969,
+          "sha256": "bcb91ef78dbec30e0d672f014b4dd71cea4619d901fe04d10323644fffb6c369"
+        }
+      ],
       "steamWorkshopId": "825244552",
       "steamPopularityRank": 7,
       "heroines": [],
